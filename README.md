@@ -25,13 +25,6 @@ OrderBy is a premium, high-performance web tool designed for bulk image renaming
   - Canvas API: For client-side image processing.
   - React Dropzone: For handling image uploads.
 
-## Navigation
-
-- [Features](#features)
-- [Build Stack](#build-stack)
-- [Local Setup](#local-setup)
-- [Usage](#usage)
-
 ## Local Setup
 
 To run OrderBy on your local machine, follow these steps:
