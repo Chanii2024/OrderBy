@@ -1,0 +1,33 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2" />
+      <feOffset dx="1" dy="1" result="offsetblur" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.3" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Stack element 1 (bottom) -->
+  <rect x="25" y="45" width="50" height="30" rx="6" fill="url(#grad1)" opacity="0.3" transform="rotate(-10 50 60)" />
+  
+  <!-- Stack element 2 (middle) -->
+  <rect x="25" y="35" width="50" height="30" rx="6" fill="url(#grad1)" opacity="0.6" transform="rotate(-5 50 50)" />
+  
+  <!-- Stack element 3 (top) -->
+  <rect x="25" y="25" width="50" height="30" rx="6" fill="url(#grad1)" filter="url(#shadow)" />
+  
+  <!-- Sorting lines on top card -->
+  <rect x="35" y="35" width="30" height="3" rx="1.5" fill="white" />
+  <rect x="35" y="41" width="20" height="3" rx="1.5" fill="white" />
+  <rect x="35" y="47" width="10" height="3" rx="1.5" fill="white" />
+</svg>
